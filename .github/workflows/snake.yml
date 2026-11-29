@@ -1,38 +1,27 @@
-# Save this file at: .github/workflows/snake.yml
-# It generates YOUR OWN contribution snake instead of borrowing platane's.
-# After the first run, switch the snake URLs in README.md to:
-#   https://raw.githubusercontent.com/bijay085/bijay085/output/github-contribution-grid-snake-dark.svg
-#   https://raw.githubusercontent.com/bijay085/bijay085/output/github-contribution-grid-snake.svg
-
-name: Generate Snake Animation
+# Draws your own contribution-graph snake every day and publishes it to the "output" branch.
+# The README reads the SVGs from that branch.
+name: Contribution snake
 
 on:
   schedule:
-    - cron: "0 0 * * *"   # every day at midnight UTC
-  workflow_dispatch:      # lets you run it manually from the Actions tab
-  push:
-    branches:
-      - master
+    - cron: "0 0 * * *"
+  workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  build:
+  snake:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
-
     steps:
-      - name: Generate snake SVGs
-        uses: Platane/snk/svg-only@v3
+      - uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#00ADB5
 
-      - name: Push to output branch
-        uses: crazy-max/ghaction-github-pages@v4
+      - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
           build_dir: dist
