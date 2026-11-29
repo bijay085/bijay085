@@ -1,5 +1,5 @@
 <!--
-  bijay085 / bijay085 · profile README · updated Sep 2026
+  bijay085 / bijay085 · profile README · updated Nov 2026
   Type:  mono  "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace
          sans  -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif
   Scale: 27/700 name · 20/600 footer · 18/600 tagline · 17/500 body · 15/400 dim · 12/600 label
@@ -11,23 +11,23 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/bijay085/bijay085/master/assets/terminal.svg?v=2" width="100%" alt="Bijay Koirala, Python developer and SEO specialist from Nepal. Builds scrapers, Telegram bots, ClickUp automation and Chrome extensions. Open for freelance.">
+<a href="https://bijaykoirala0.com.np/"><img src="https://raw.githubusercontent.com/bijay085/bijay085/master/assets/hero.svg" width="100%" alt="Bijay Koirala, SEO expert in Nepal: SEO Executive at RankMeTop and SEO Strategist at RestoRefine."></a>
 
 <br><br>
 
-<a href="https://bijaykoirala0.com.np/"><img src="https://raw.githubusercontent.com/bijay085/bijay085/master/assets/tagline.svg?v=2" width="86%" alt="Hire a Python and SEO developer from Nepal: bots, scrapers and Chrome extensions, ClickUp to Sheets to Slack automation, technical SEO that moves Search Console, custom tools at prices that make sense."></a>
-
-<br><br>
-
-<a href="mailto:bijaykoirala003@gmail.com"><img src="https://img.shields.io/badge/Email-hire%20me-00ADB5?style=flat-square&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email Bijay Koirala"></a>
+<a href="mailto:bijaykoirala003@gmail.com"><img src="https://img.shields.io/badge/Email-contact-00ADB5?style=flat-square&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email Bijay Koirala"></a>
 &nbsp;
-<a href="https://bijaykoirala0.com.np/"><img src="https://img.shields.io/badge/Portfolio-bijaykoirala0.com.np-00ADB5?style=flat-square&logo=googlechrome&logoColor=white&labelColor=0D1117" alt="Portfolio"></a>
+<a href="https://bijaykoirala0.com.np/"><img src="https://img.shields.io/badge/Portfolio-bijaykoirala0.com.np-00ADB5?style=flat-square&logo=googlechrome&logoColor=white&labelColor=0D1117" alt="Bijay Koirala SEO portfolio"></a>
 &nbsp;
-<a href="https://www.linkedin.com/in/bijay-koirala/"><img src="https://img.shields.io/badge/LinkedIn-connect-00ADB5?style=flat-square&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/bijay-koirala/"><img src="https://img.shields.io/badge/LinkedIn-connect-00ADB5?style=flat-square&logo=linkedin&logoColor=white&labelColor=0D1117" alt="Bijay Koirala on LinkedIn"></a>
 &nbsp;
 <a href="https://chromewebstore.google.com/detail/seo-checker/kkkmgadddcabjfccbknmalbhiecfheog"><img src="https://img.shields.io/badge/Web_Store-3_extensions-00ADB5?style=flat-square&logo=googlechrome&logoColor=white&labelColor=0D1117" alt="Three published Chrome extensions"></a>
 &nbsp;
 <a href="https://github.com/bijay085?tab=followers"><img src="https://img.shields.io/github/followers/bijay085?style=flat-square&color=00ADB5&labelColor=0D1117&logo=github&logoColor=white&label=Followers" alt="Followers"></a>
+
+<br><br>
+
+<sub><a href="#about">About</a> &nbsp;·&nbsp; <a href="#seo">SEO Work</a> &nbsp;·&nbsp; <a href="#extensions">Extensions</a> &nbsp;·&nbsp; <a href="#automation">Automation</a> &nbsp;·&nbsp; <a href="#experience">Experience</a> &nbsp;·&nbsp; <a href="#work">Work With Me</a> &nbsp;·&nbsp; <a href="#contact">Contact</a></sub>
 
 </div>
 
@@ -35,64 +35,71 @@
 
 <!-- ══════════════════════════ ABOUT ══════════════════════════ -->
 
-## 👋 About Me
+<a name="about"></a>
+## About Me
 
-**Bijay Koirala**, **Python developer and SEO specialist from Nepal**. I make manual work disappear: web scrapers, Telegram and Discord bots, ClickUp and Slack automation, Search Console reporting, and three published **Chrome extensions**.
+I'm **Bijay Koirala**, an **SEO expert in Nepal**: SEO Executive at RankMeTop and SEO Strategist at RestoRefine. I handle SEO for ecommerce, SaaS and service businesses in the US, UK, Ireland and Australia, and I build Python automation and Chrome extensions on the side.
 
-🎓 &nbsp;Bachelor's in computer applications, **completed August 2026**.
-
-💼 &nbsp;Day job: **service-sector SEO**. Service pages, technical audits, Search Console growth. Before that, 3-4 months leading **ecommerce SEO** projects with consistent GSC and sales wins. Numbers on request if you're hiring.
-
-🌙 &nbsp;Nights and weekends: **freelance automation**. Custom tools, workflow connectors, scrapers, small websites, honest prices.
-
-<div align="center">
 <table>
-<tr>
-<td align="center" width="20%"><br><b>🚀 Projects</b><br><br><h3>20+</h3></td>
-<td align="center" width="20%"><br><b>🤝 Clients</b><br><br><h3>10+</h3></td>
-<td align="center" width="20%"><br><b>🧩 Extensions</b><br><br><h3>3 live</h3></td>
-<td align="center" width="20%"><br><b>⚡ Reply</b><br><br><h3>&lt; 24h</h3></td>
-<td align="center" width="20%"><br><b>🟢 Status</b><br><br><h3>Open</h3></td>
-</tr>
+<tr><td width="28%"><b>Portfolio</b></td><td><a href="https://bijaykoirala0.com.np/">bijaykoirala0.com.np</a>: case studies, services and pricing</td></tr>
+<tr><td><b>Roles</b></td><td>SEO Executive, RankMeTop &nbsp;·&nbsp; SEO Strategist, RestoRefine</td></tr>
+<tr><td><b>Industries</b></td><td>Home services, ecommerce, SaaS and AI tools, agencies and IT services</td></tr>
+<tr><td><b>Education</b></td><td>Bachelor in Computer Application (BCA), Nepal Mega College, 2026</td></tr>
+<tr><td><b>Based in</b></td><td>Nepal (GMT+5:45), working with clients worldwide</td></tr>
+<tr><td><b>Languages</b></td><td>English &nbsp;·&nbsp; Nepali &nbsp;·&nbsp; Hindi</td></tr>
+<tr><td><b>Track record</b></td><td>15+ Python solutions &nbsp;·&nbsp; 10+ clients &nbsp;·&nbsp; 3 live Chrome extensions</td></tr>
+<tr><td><b>Availability</b></td><td>Selected remote contracts &nbsp;·&nbsp; replies within 24 hours</td></tr>
 </table>
-</div>
 
 <details>
-<summary><b>💻 &nbsp;whoami</b> &nbsp;<sub>(click)</sub></summary>
+<summary><b>whoami</b> &nbsp;<sub>(click)</sub></summary>
 
 <br>
 
 ```python
 class Bijay:
     name      = "Bijay Koirala"
-    role      = "Python Developer · SEO Specialist"
+    role      = "SEO Executive · SEO Strategist · Python Automation"
     based_in  = "Nepal 🇳🇵  (GMT+5:45)"
-    day_job   = "SEO for service businesses"
-    side_work = "Freelance automation and Chrome extensions"
+    serves    = "Clients worldwide, incl. US, UK, Ireland, Australia"
+    languages = ["English", "Nepali", "Hindi"]
+    website   = "https://bijaykoirala0.com.np/"
 
     stack = {
+        "seo":        ["Search Console", "GA4", "Ahrefs", "Semrush", "Screaming Frog"],
         "scraping":   ["Requests", "Selenium", "BeautifulSoup"],
-        "backend":    ["Flask", "MongoDB", "REST APIs"],
+        "backend":    ["Flask", "Django", "MongoDB", "REST APIs"],
         "bots":       ["Telebot", "discord.py"],
         "automation": ["ClickUp API", "Apps Script", "Slack webhooks"],
         "extensions": ["Chrome Manifest V3", "JavaScript"],
-        "seo":        ["Search Console", "GA4", "Screaming Frog", "Semrush"],
         "data":       ["Power BI", "Excel", "Google Sheets"],
     }
 
     def hire_me_for(self):
-        return ["automation tools", "web scraping", "bots",
-                "ClickUp / Slack / Sheets integrations",
-                "Chrome extensions", "technical SEO", "service pages"]
+        return ["SEO audits and strategy", "topical maps", "on-page SEO",
+                "Search Console reporting", "automation tools",
+                "ClickUp / Slack / Sheets integrations", "Chrome extensions"]
 ```
 
 </details>
 
+<!-- ══════════════════════ SEO WORK ══════════════════════ -->
+
+<a name="seo"></a>
+## SEO Work
+
+<a href="https://bijaykoirala0.com.np/#results"><img src="https://raw.githubusercontent.com/bijay085/bijay085/master/assets/seo-services.svg" width="100%" alt="SEO services: audits and strategy, topical maps, reporting, ecommerce SEO, AEO and GEO, case studies."></a>
+
+SEO audits and strategy, topical maps and content planning, Search Console and GA4 reporting, ecommerce product and collection page SEO, and AEO and GEO for AI search. Read the [case studies](https://bijaykoirala0.com.np/#results) and [pricing](https://bijaykoirala0.com.np/#pricing) on my portfolio.
+
+<img src="https://raw.githubusercontent.com/bijay085/bijay085/master/assets/divider.svg?v=2" width="100%" alt="">
+
 <!-- ══════════════════════ EXTENSIONS ══════════════════════ -->
 
-## 🧩 Chrome Extensions
+<a name="extensions"></a>
+## Chrome Extensions
 
-<div align="center"><sub>Three tools on the Chrome Web Store. Free. Built because SEO work needed them.</sub></div>
+<div align="center"><sub>Three tools on the Chrome Web Store. Free. Built because SEO work needed them. Full list on my <a href="https://bijaykoirala0.com.np/#projects">portfolio projects page</a>.</sub></div>
 
 <br>
 
@@ -110,16 +117,16 @@ class Bijay:
 <br><h3>📝 InfoFill</h3>
 <a href="https://chromewebstore.google.com/detail/infofill/pahmcohlbodgpmagnneghackbogangdc"><img src="https://img.shields.io/badge/Add_to_Chrome-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Install InfoFill"></a>
 <br><br>
-<p align="left"><b>Smart form autofill.</b> Save profiles and snippets once, drop them into signups, directory submissions and outreach forms in one click. For the data entry that eats afternoons.</p>
-<sub><code>Autofill</code> &nbsp; <code>Outreach</code></sub>
+<p align="left"><b>Smart form autofill.</b> Save business details once and fill citation, directory, listing and outreach forms in one click.</p>
+<sub><code>Autofill</code> &nbsp; <code>Citations</code></sub>
 <br><br>
 </td>
 <td width="33%" valign="top" align="center">
 <br><h3>📊 SERP Sheet</h3>
 <a href="https://chromewebstore.google.com/detail/serp-sheet/loomginndkpobojjpgigmgchdoehepem"><img src="https://img.shields.io/badge/Add_to_Chrome-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Install SERP Sheet"></a>
 <br><br>
-<p align="left"><b>Google results into a spreadsheet</b>: positions, titles, URLs, snippets. Rank tracking and competitor research without a paid SERP API. Search, click, export.</p>
-<sub><code>SERP scraping</code> &nbsp; <code>Rank tracking</code></sub>
+<p align="left"><b>Google results into a spreadsheet</b>: positions, titles, URLs, snippets. Rank checks and competitor research straight into Google Sheets.</p>
+<sub><code>SERP research</code> &nbsp; <code>Rank tracking</code></sub>
 <br><br>
 </td>
 </tr>
@@ -131,14 +138,15 @@ class Bijay:
 
 <!-- ══════════════════════ AUTOMATION ══════════════════════ -->
 
-## ⚙️ Automation That Runs Without Me
+<a name="automation"></a>
+## Automation That Runs Without Me
 
 Everything here is in production for real teams.
 
 <table>
 <tr>
 <td width="30%" valign="top"><br><b>📧&nbsp;&nbsp;Email&nbsp;→&nbsp;Slack</b><br><br></td>
-<td width="70%" valign="top"><br>Leads, orders and alerts parsed from the inbox and posted to the right channel, formatted. No more "did anyone see that email?"<br><br></td>
+<td width="70%" valign="top"><br>Leads, orders and alerts parsed from the inbox and posted to the right channel, formatted.<br><br></td>
 </tr>
 <tr>
 <td valign="top"><br><b>🔄&nbsp;&nbsp;Sheets&nbsp;↔&nbsp;ClickUp&nbsp;↔&nbsp;Slack</b><br><br></td>
@@ -146,11 +154,11 @@ Everything here is in production for real teams.
 </tr>
 <tr>
 <td valign="top"><br><b>🤖&nbsp;&nbsp;Bot&nbsp;Ecosystem</b><br><br></td>
-<td valign="top"><br>Telegram and Discord bots serving <b>thousands of users</b>: command routing, roles, scheduled jobs, dashboards. &nbsp;<a href="https://github.com/bijay085/Projects/tree/master/Bots">Repo</a><br><br></td>
+<td valign="top"><br>Telegram and Discord bots with command routing, roles, scheduled jobs and dashboards. &nbsp;<a href="https://github.com/bijay085/Projects/tree/master/Bots">Repo</a><br><br></td>
 </tr>
 <tr>
 <td valign="top"><br><b>🕷️&nbsp;&nbsp;Scraper&nbsp;Suite</b><br><br></td>
-<td valign="top"><br>15+ private scrapers and API clients that survive rate limits, captchas and layout changes. Scheduled, unattended.<br><br></td>
+<td valign="top"><br>15+ private scrapers and API clients that handle rate limits and layout changes. Scheduled, unattended.<br><br></td>
 </tr>
 <tr>
 <td valign="top"><br><b>📈&nbsp;&nbsp;GSC&nbsp;Reporting</b><br><br></td>
@@ -162,11 +170,11 @@ Everything here is in production for real teams.
 
 <!-- ══════════════════════ STACK ══════════════════════ -->
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,js,html,css,flask,mongodb,mysql,selenium,git,github,vscode,postman&theme=dark" alt="Python, JavaScript, HTML, CSS, Flask, MongoDB, MySQL, Selenium, Git, GitHub, VS Code, Postman">
+<img src="https://skillicons.dev/icons?i=python,js,html,css,flask,django,mongodb,mysql,selenium,git,github,vscode,postman&theme=dark" alt="Python, JavaScript, HTML, CSS, Flask, Django, MongoDB, MySQL, Selenium, Git, GitHub, VS Code, Postman">
 
 <br><br>
 
@@ -174,9 +182,11 @@ Everything here is in production for real teams.
 &nbsp;
 <img src="https://img.shields.io/badge/GA4-E37400?style=flat-square&logo=googleanalytics&logoColor=white&labelColor=0D1117" alt="GA4">
 &nbsp;
-<img src="https://img.shields.io/badge/Screaming_Frog-3DDC84?style=flat-square&logo=frog&logoColor=white&labelColor=0D1117" alt="Screaming Frog">
+<img src="https://img.shields.io/badge/Ahrefs-054ADA?style=flat-square&logoColor=white&labelColor=0D1117" alt="Ahrefs">
 &nbsp;
 <img src="https://img.shields.io/badge/Semrush-FF642D?style=flat-square&logo=semrush&logoColor=white&labelColor=0D1117" alt="Semrush">
+&nbsp;
+<img src="https://img.shields.io/badge/Screaming_Frog-3DDC84?style=flat-square&logo=frog&logoColor=white&labelColor=0D1117" alt="Screaming Frog">
 &nbsp;
 <img src="https://img.shields.io/badge/ClickUp-7B68EE?style=flat-square&logo=clickup&logoColor=white&labelColor=0D1117" alt="ClickUp">
 &nbsp;
@@ -187,35 +197,41 @@ Everything here is in production for real teams.
 <img src="https://img.shields.io/badge/Manifest_V3-4285F4?style=flat-square&logo=googlechrome&logoColor=white&labelColor=0D1117" alt="Chrome Manifest V3">
 &nbsp;
 <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black&labelColor=0D1117" alt="Power BI">
-&nbsp;
-<img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white&labelColor=0D1117" alt="Burp Suite">
 
 </div>
 
 <!-- ══════════════════════ EXPERIENCE ══════════════════════ -->
 
-## 📍 Experience
+<a name="experience"></a>
+## Experience
+
+<sub>Full details on my <a href="https://bijaykoirala0.com.np/#experience">portfolio experience section</a>.</sub>
 
 <table>
 <tr>
-<td width="24%" valign="top"><br><b>2026 · now</b><br><br></td>
-<td width="30%" valign="top"><br><b>SEO Specialist</b><br><sub>Service sector</sub><br><br></td>
-<td width="46%" valign="top"><br>Service pages, technical audits, Search Console growth.<br><br></td>
+<td width="24%" valign="top"><br><b>Sep 2026 · now</b><br><br></td>
+<td width="30%" valign="top"><br><b>SEO Strategist</b><br><sub>RestoRefine · Contract</sub><br><br></td>
+<td width="46%" valign="top"><br>SEO strategy, audits, topical maps, content planning and reporting.<br><br></td>
 </tr>
 <tr>
-<td valign="top"><br><b>2026 · 3-4 months</b><br><br></td>
-<td valign="top"><br><b>Ecommerce SEO</b><br><sub>Led projects</sub><br><br></td>
-<td valign="top"><br>Consistent GSC and sales wins. Numbers on request.<br><br></td>
+<td valign="top"><br><b>Jul 2026 · Dec 2026</b><br><br></td>
+<td valign="top"><br><b>SEO Executive</b><br><sub>RankMeTop · Full-time</sub><br><br></td>
+<td valign="top"><br>SEO for international client projects: ecommerce product and collection pages, service pages, landing pages and blogs.<br><br></td>
 </tr>
 <tr>
-<td valign="top"><br><b>Dec 2025 - Mar 2026</b><br><br></td>
-<td valign="top"><br><b>SEO Intern</b><br><br></td>
-<td valign="top"><br>On-page work, GSC, technical checks.<br><br></td>
+<td valign="top"><br><b>Mar 2026 · Jun 2026</b><br><br></td>
+<td valign="top"><br><b>SEO Trainee</b><br><sub>RankMeTop</sub><br><br></td>
+<td valign="top"><br>Keyword research, SEO audits, analysis and implementation support.<br><br></td>
 </tr>
 <tr>
-<td valign="top"><br><b>2025 · now</b><br><br></td>
-<td valign="top"><br><b>Freelance Developer</b><br><sub>Self-employed</sub><br><br></td>
-<td valign="top"><br>Automation, bots, scrapers, extensions. 20+ projects, 10+ clients.<br><br></td>
+<td valign="top"><br><b>Dec 2025 · Mar 2026</b><br><br></td>
+<td valign="top"><br><b>SEO Intern</b><br><sub>RankMeTop</sub><br><br></td>
+<td valign="top"><br>Supported five to seven international client projects.<br><br></td>
+</tr>
+<tr>
+<td valign="top"><br><b>Oct 2024 · Dec 2025</b><br><br></td>
+<td valign="top"><br><b>Python Automation Contractor</b><br><sub>Self-employed</sub><br><br></td>
+<td valign="top"><br>15+ automation solutions for 10+ clients: scrapers, APIs, data workflows and bots.<br><br></td>
 </tr>
 </table>
 
@@ -223,18 +239,17 @@ Everything here is in production for real teams.
 
 <!-- ══════════════════════ HIRE ══════════════════════ -->
 
-## 💼 Hire Me
+<a name="work"></a>
+## Work With Me
 
-Looking for a **freelance Python developer**, a **web scraping expert**, someone to **automate ClickUp, Slack and Google Sheets**, an **SEO specialist who can code**, or a **custom Chrome extension**? This is that page.
+Looking for an **SEO expert in Nepal** for remote SEO work, a **Python automation developer**, someone to **connect ClickUp, Slack and Google Sheets**, or a **custom Chrome extension**? I take on a limited number of selected remote contracts alongside my SEO roles.
 
-**How it goes:** you describe the pain → I find the API and the bottleneck → I build it in Python, Apps Script or an extension → it runs on schedule and you stop thinking about it.
-
-<sub>Prices below are starting points for small jobs. Bigger scopes get a fixed quote.</sub>
+**SEO pricing** (audits, advice and monthly SEO) is on my [portfolio pricing section](https://bijaykoirala0.com.np/#pricing). Development work starts from the prices below; bigger scopes get a fixed quote.
 
 <table>
 <tr>
 <td width="26%" valign="top"><br><b>🕷️&nbsp;&nbsp;Web&nbsp;Scraping</b><br><br></td>
-<td width="60%" valign="top"><br>Any site, any scale. Anti-bot handling, proxies, clean CSV / JSON / Sheets.<br><br></td>
+<td width="60%" valign="top"><br>Public data from websites and APIs, cleaned into CSV, JSON or Sheets.<br><br></td>
 <td width="14%" valign="top" align="right"><br><b>from $15</b><br><br></td>
 </tr>
 <tr>
@@ -253,33 +268,25 @@ Looking for a **freelance Python developer**, a **web scraping expert**, someone
 <td valign="top" align="right"><br><b>from $50</b><br><br></td>
 </tr>
 <tr>
-<td valign="top"><br><b>🔍&nbsp;&nbsp;Technical&nbsp;SEO</b><br><br></td>
-<td valign="top"><br>Audits, service pages, on-page fixes, Search Console monitoring.<br><br></td>
-<td valign="top" align="right"><br><b>from $50</b><br><br></td>
-</tr>
-<tr>
 <td valign="top"><br><b>📊&nbsp;&nbsp;Data&nbsp;&amp;&nbsp;Reporting</b><br><br></td>
 <td valign="top"><br>Raw data to scheduled Power BI or Sheets dashboards.<br><br></td>
 <td valign="top" align="right"><br><b>from $100</b><br><br></td>
 </tr>
 <tr>
-<td valign="top"><br><b>🌐&nbsp;&nbsp;Small&nbsp;Websites</b><br><br></td>
+<td valign="top"><br><b>🌐&nbsp;&nbsp;Websites</b><br><br></td>
 <td valign="top"><br>Fast static sites and service pages built for search from day one.<br><br></td>
 <td valign="top" align="right"><br><b>from $100</b><br><br></td>
-</tr>
-<tr>
-<td valign="top"><br><b>💬&nbsp;&nbsp;Tech&nbsp;Help</b><br><br></td>
-<td valign="top"><br>Consulting, debugging, architecture, "just make it work" calls.<br><br></td>
-<td valign="top" align="right"><br><b>$50 / hr</b><br><br></td>
 </tr>
 </table>
 
 > [!TIP]
-> **Not sure what you need?** Send two lines about the manual thing you're tired of doing to **bijaykoirala003@gmail.com**. Within 24 hours you'll know if it's automatable, roughly what it costs, and how long it takes. No call required.
+> **Not sure what you need?** Send two lines about the problem to **bijaykoirala003@gmail.com**. Within 24 hours you'll know whether it fits, roughly what it costs and how long it takes.
 
 <!-- ══════════════════════ STATS ══════════════════════ -->
 
-## 📊 GitHub Activity
+<details>
+<summary><b>GitHub activity</b> &nbsp;<sub>(click)</sub></summary>
+<br>
 
 <div align="center">
 
@@ -302,8 +309,10 @@ Looking for a **freelance Python developer**, a **web scraping expert**, someone
 
 </div>
 
+</details>
+
 <details>
-<summary><b>📈 &nbsp;Commit graph, languages and trophies</b></summary>
+<summary><b>Commit graph, languages and trophies</b></summary>
 <br>
 <div align="center">
 <picture>
@@ -321,13 +330,28 @@ Looking for a **freelance Python developer**, a **web scraping expert**, someone
 </details>
 
 <details>
-<summary><b>🗄️ &nbsp;Archive: college projects</b> &nbsp;<sub>(closed, kept for the record)</sub></summary>
+<summary><b>Projects and archive</b></summary>
 <br>
 <table>
 <tr>
-<td width="30%" valign="top"><br><b>🛡️&nbsp;&nbsp;<a href="https://github.com/bijay085/College-Project">FraudShield</a></b><br><br></td>
-<td width="50%" valign="top"><br>Rule-based ecommerce fraud detection with real-time transaction scoring. Final year project.<br><br></td>
+<td width="30%" valign="top"><br><b>🛡️&nbsp;&nbsp;<a href="https://github.com/bijay085/FraudShield-Project">FraudShield</a></b><br><br></td>
+<td width="50%" valign="top"><br>Rule-based ecommerce fraud detection with transaction scoring and explainable flags.<br><br></td>
 <td width="20%" valign="top"><br><sub>Python · Flask · MongoDB</sub><br><br></td>
+</tr>
+<tr>
+<td valign="top"><br><b>🧾&nbsp;&nbsp;<a href="https://github.com/bijay085/netaudit_full">NetAudit</a></b><br><br></td>
+<td valign="top"><br>MikroTik RouterOS configuration audit with scored findings and remediation guidance.<br><br></td>
+<td valign="top"><br><sub>Python · Django · SQLite</sub><br><br></td>
+</tr>
+<tr>
+<td valign="top"><br><b>📱&nbsp;&nbsp;<a href="https://github.com/bijay085/NothingWidget">NothingWidget</a></b><br><br></td>
+<td valign="top"><br>Native Android widget platform inspired by Nothing OS.<br><br></td>
+<td valign="top"><br><sub>Kotlin · Jetpack Compose</sub><br><br></td>
+</tr>
+<tr>
+<td valign="top"><br><b>💊&nbsp;&nbsp;<a href="https://github.com/bijay085/medicine-reminder">Medicine Reminder</a></b><br><br></td>
+<td valign="top"><br>Android-first medicine schedules, dose history and local notifications.<br><br></td>
+<td valign="top"><br><sub>Expo · React Native · TypeScript</sub><br><br></td>
 </tr>
 <tr>
 <td valign="top"><br><b>🌐&nbsp;&nbsp;<a href="https://github.com/bijay085/Projects/tree/master/CMS%20Site">CMS Platform</a></b><br><br></td>
@@ -345,11 +369,9 @@ Looking for a **freelance Python developer**, a **web scraping expert**, someone
 
 <!-- ══════════════════════ OFF THE CLOCK ══════════════════════ -->
 
-## 🎲 Off the Clock
+## Off the Clock
 
 🎮 &nbsp;Fighting games. I lose with technique.
-
-🕵️ &nbsp;Burp Suite pentesting. Started as curiosity, now it's how I audit client sites.
 
 📈 &nbsp;SEO experiments on my own domains. Search Console is a hobby, apparently.
 
@@ -357,21 +379,22 @@ Looking for a **freelance Python developer**, a **web scraping expert**, someone
 
 <!-- ══════════════════════ CONTACT ══════════════════════ -->
 
-## 🤝 Let's Build Something
+<a name="contact"></a>
+## Let's Work Together
 
 <div align="center">
 
-<sub>Freelance Python developer · SEO specialist · Automation and Chrome extension builder · Nepal<br>
-Custom tools, scrapers, bots, ClickUp / Slack / Sheets automation, technical SEO, service pages.<br>
-Fair prices, fast replies, proof of results on request.</sub>
+<sub><a href="https://bijaykoirala0.com.np/">Bijay Koirala</a> · SEO expert in Nepal · SEO Executive and SEO Strategist · Python automation and Chrome extensions<br>
+SEO audits, topical maps, on-page SEO, Search Console reporting, automation and custom tools.<br>
+Working with clients worldwide, including the US, UK, Ireland and Australia.</sub>
 
 <br><br>
 
 <a href="mailto:bijaykoirala003@gmail.com"><img src="https://img.shields.io/badge/Email-bijaykoirala003%40gmail.com-00ADB5?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email"></a>
 &nbsp;
-<a href="https://bijaykoirala0.com.np/"><img src="https://img.shields.io/badge/Portfolio-visit-00ADB5?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0D1117" alt="Portfolio"></a>
+<a href="https://bijaykoirala0.com.np/"><img src="https://img.shields.io/badge/Portfolio-visit-00ADB5?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0D1117" alt="Bijay Koirala SEO portfolio"></a>
 &nbsp;
-<a href="https://www.linkedin.com/in/bijay-koirala/"><img src="https://img.shields.io/badge/LinkedIn-connect-00ADB5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/bijay-koirala/"><img src="https://img.shields.io/badge/LinkedIn-connect-00ADB5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="Bijay Koirala on LinkedIn"></a>
 
 <br><br>
 
