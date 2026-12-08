@@ -6,6 +6,8 @@
 <a href="https://www.linkedin.com/in/bijay-koirala/"><img src="https://img.shields.io/badge/LinkedIn-bijay--koirala-00ADB5?style=flat-square&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn"></a>
 <a href="mailto:bijaykoirala003@gmail.com"><img src="https://img.shields.io/badge/Email-bijaykoirala003%40gmail.com-00ADB5?style=flat-square&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email"></a>
 
+# Bijay Koirala: SEO Expert in Nepal
+
 </div>
 
 I work in SEO and build the tools that make it faster: Python scripts, scrapers, API connectors and Chrome extensions. Most of what's here started as a manual task I got tired of doing.
