@@ -22,7 +22,7 @@ I work in SEO and build the tools that make it faster: Python scripts, scrapers,
 |---|---|---|---|
 | [SEO-Tools](https://github.com/bijay085/SEO-Tools) | Open collection of SEO utilities: heading extractor, lightweight scraper and more | Python | Growing |
 | [netaudit_full](https://github.com/bijay085/netaudit_full) | MikroTik RouterOS config audit: parses `.rsc` exports, scores findings, suggests fixes | Python, Django | Active |
-| [NothingWidget](https://github.com/bijay085/NothingWidget) | Android widgets inspired by Nothing OS: clock, weather, screen time, device health | Kotlin, Compose | Active |
+| [NothingLab](https://github.com/bijay085/NothingLab) | Nothing Phone app: Glyph Matrix animations, notification Glyphs, Nothing-style widgets and live wallpapers | Kotlin, Compose | Active |
 | [FraudShield-Project](https://github.com/bijay085/FraudShield-Project) | Rule-based ecommerce fraud scoring with explainable flags | Flask, MongoDB | Done |
 | [medicine-reminder](https://github.com/bijay085/medicine-reminder) | Offline-first medicine schedules, dose history and alarms | Expo, TypeScript | Done |
 | [Dimmer](https://github.com/bijay085/Dimmer) | Dims a main or second display, with a night-light mode | Python | Utility |
