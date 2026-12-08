@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://bijaykoirala0.com.np/"><img src="https://raw.githubusercontent.com/bijay085/bijay085/master/assets/hero.svg" width="100%" alt="Bijay Koirala, SEO expert in Nepal: SEO Executive at RankMeTop and SEO Strategist at RestoRefine."></a>
+<a href="https://bijaykoirala0.com.np/"><img src="https://raw.githubusercontent.com/bijay085/bijay085/master/assets/hero.svg" width="100%" alt="Bijay Koirala, SEO Expert in Nepal: SEO strategist and automation developer."></a>
 
 <a href="https://bijaykoirala0.com.np/"><img src="https://img.shields.io/badge/Portfolio-bijaykoirala0.com.np-00ADB5?style=flat-square&labelColor=0D1117" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/bijay-koirala/"><img src="https://img.shields.io/badge/LinkedIn-bijay--koirala-00ADB5?style=flat-square&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn"></a>
@@ -14,7 +14,7 @@ I work in SEO and build the tools that make it faster: Python scripts, scrapers,
 
 ### Right now
 
-- Running SEO for client sites as SEO Executive at RankMeTop and SEO Strategist at RestoRefine
+- SEO Strategist at RestoRefine, running SEO for in-house and client sites
 - Maintaining three Chrome extensions I use in that work: [SEO Checker](https://chromewebstore.google.com/detail/seo-checker/kkkmgadddcabjfccbknmalbhiecfheog), [SERP Sheet](https://chromewebstore.google.com/detail/serp-sheet/loomginndkpobojjpgigmgchdoehepem) and [InfoFill](https://chromewebstore.google.com/detail/infofill/pahmcohlbodgpmagnneghackbogangdc)
 - Building AI skills and agent workflows that follow a real SEO process
 
